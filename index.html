@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applied Chemistry Endsem Topic Analysis</title>
+  <style>
+:root {
+  color-scheme: light;
+  --bg: #f7f4ee;
+  --paper: #fffdf8;
+  --ink: #22201c;
+  --muted: #6e665b;
+  --line: #ded5c8;
+  --accent: #236c63;
+  --accent-soft: #e6f1ee;
+  --warn: #9a5b18;
+  --warn-soft: #fff2dc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+main {
+  width: min(1060px, calc(100% - 32px));
+  margin: 28px auto 56px;
+  padding: 34px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(54, 41, 21, 0.08);
+}
+h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; }
+h2 { margin: 34px 0 12px; padding-top: 20px; border-top: 2px solid var(--line); font-size: 1.45rem; }
+h3 { margin: 26px 0 8px; font-size: 1.08rem; color: var(--accent); }
+p { margin: 8px 0 14px; }
+ul { margin: 8px 0 18px; padding-left: 24px; }
+li { margin: 5px 0; }
+code { padding: 0.12rem 0.32rem; border-radius: 4px; background: #eee6da; font-size: 0.92em; }
+.table-wrap { overflow-x: auto; margin: 14px 0 26px; border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; min-width: 720px; background: #fffaf0; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--accent-soft); color: #123f39; font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong.label { color: var(--warn); }
+.callout { padding: 14px 16px; background: var(--warn-soft); border-left: 4px solid var(--warn); border-radius: 6px; }
+.meta { color: var(--muted); margin-bottom: 24px; }
+@media (max-width: 720px) {
+  main { width: min(100% - 18px, 1060px); margin-top: 10px; padding: 22px 16px; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.25rem; }
+  body { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+  <main>
+    <h1>Applied Chemistry Endsem Topic Analysis</h1>
+    <p class="meta">Source PDF: <code>AC END TERM B2B.pdf</code></p>
+    <p>Papers found: July 2023, June 2024, May-June 2025</p>
+    <p class="callout">Counts below mean "how many question/sub-question appearances" across these 3 papers, including compulsory Q1. Use them as revision priority, not exact mark weightage.</p>
+    <h2>Quick Read</h2>
+    <div class="table-wrap"><table>
+    <thead>
+    <tr><th>Priority</th><th>Topics</th><th>Why</th></tr>
+    </thead><tbody>
+    <tr><td>Do deeply</td><td>Calorific value numericals, coal analysis/carbonization, cracking/knocking, water hardness numericals, lime-soda, boiler conditioning, corrosion mechanisms/factors, green chemistry, nanomaterial BET/TEM</td><td>Repeated in almost every paper; often numerical or long-answer.</td></tr>
+    <tr><td>Do well</td><td>Phase rule terms, water phase diagram, lead-silver system, polymer classification, common polymers like Bakelite/Nylon/LDPE/Glyptal</td><td>Repeated, usually direct theory/diagram questions.</td></tr>
+    <tr><td>Skim but don't ignore</td><td>Zeolite, ion exchange, alkalinity, RO/desalination, sacrificial protection, producer/gaseous fuels</td><td>Asked, but less frequently or as smaller parts.</td></tr>
+    <tr><td>Lowest priority from these papers</td><td>Municipal water treatment, breakpoint chlorination, defluoridation, galvanization/tinning/electroplating, zinc-magnesium details beyond congruent melting</td><td>Not directly seen in these 3 papers; keep basic definitions ready.</td></tr>
+    </tbody></table></div>
+    <h2>High-Weightage Map</h2>
+    <div class="table-wrap"><table>
+    <thead>
+    <tr><th>Unit</th><th>Topic</th><th>Asked</th><th>Level</th><th>Revision call</th></tr>
+    </thead><tbody>
+    <tr><td>I</td><td>Petroleum cracking, knocking, octane/cetane links</td><td>6</td><td>Medium</td><td>Do deeply: mechanism, advantages, chemical structure trends.</td></tr>
+    <tr><td>I</td><td>Coal analysis, carbonization, Otto-Hoffmann oven</td><td>5</td><td>Medium</td><td>Do deeply: diagram + by-products + proximate/ultimate numericals.</td></tr>
+    <tr><td>I</td><td>Calorific value/Bomb/Boy's calorimeter</td><td>5</td><td>Medium</td><td>Do deeply: formulas, corrections, units, NCV/GCV.</td></tr>
+    <tr><td>I</td><td>Fuel comparison/gaseous fuels/producer gas</td><td>3</td><td>Easy</td><td>Prepare short notes and comparison points.</td></tr>
+    <tr><td>I</td><td>Combustion air/oxygen numericals</td><td>2</td><td>Medium</td><td>Practice formula-based numericals.</td></tr>
+    <tr><td>II</td><td>Phase rule basics, phase diagrams, degree of freedom</td><td>5</td><td>Medium</td><td>Do well: definitions + diagram language.</td></tr>
+    <tr><td>II</td><td>Polymer basics: functionality, classification, thermoset/thermoplastic, addition/condensation</td><td>4</td><td>Easy-Medium</td><td>Do well: direct theory, examples.</td></tr>
+    <tr><td>II</td><td>Individual polymers: LDPE, Nylon, Bakelite, Glyptal, Teflon, PAN</td><td>4</td><td>Medium</td><td>Learn monomers, preparation, properties, uses.</td></tr>
+    <tr><td>II</td><td>Specialty polymers: conducting, LCP, electroluminescent, biodegradable</td><td>3</td><td>Easy</td><td>Short notes are enough, but conducting polymers repeat.</td></tr>
+    <tr><td>II</td><td>Lead-silver system/desilverisation</td><td>2</td><td>Medium-Difficult</td><td>Do well with diagram and application.</td></tr>
+    <tr><td>II</td><td>Water system phase diagram</td><td>2</td><td>Medium</td><td>Diagram-heavy; prepare curves/areas/triple point/supercooling.</td></tr>
+    <tr><td>III</td><td>Boiler problems and internal conditioning</td><td>6</td><td>Medium</td><td>Do deeply: scales/sludges, caustic embrittlement, priming/foaming, Calgon/phosphate/carbonate.</td></tr>
+    <tr><td>III</td><td>Hardness, CaCO3 equivalents, EDTA</td><td>5</td><td>Medium</td><td>Do deeply: numericals are frequent.</td></tr>
+    <tr><td>III</td><td>Lime-soda process</td><td>4</td><td>Medium-Difficult</td><td>Do deeply: reactions + numerical method.</td></tr>
+    <tr><td>III</td><td>Alkalinity</td><td>2</td><td>Medium</td><td>Practice P/M indicator numericals.</td></tr>
+    <tr><td>III</td><td>Zeolite process</td><td>2</td><td>Easy-Medium</td><td>Learn process, regeneration, limitations.</td></tr>
+    <tr><td>III</td><td>Ion exchange</td><td>1</td><td>Medium</td><td>Prepare one long answer.</td></tr>
+    <tr><td>III</td><td>RO/desalination</td><td>1</td><td>Easy</td><td>Short note level.</td></tr>
+    <tr><td>IV</td><td>Corrosion types/factors, stress/differential aeration</td><td>6</td><td>Medium</td><td>Do deeply: factors + examples.</td></tr>
+    <tr><td>IV</td><td>Green chemistry/green technology</td><td>5</td><td>Easy</td><td>Do deeply because it is scoring and repeated.</td></tr>
+    <tr><td>IV</td><td>Nanomaterials: properties, BET/TEM, applications</td><td>5</td><td>Medium</td><td>Do deeply: BET vs TEM + applications.</td></tr>
+    <tr><td>IV</td><td>Rusting/dry/wet/electrochemical corrosion mechanisms</td><td>5</td><td>Medium-Difficult</td><td>Do deeply with reactions.</td></tr>
+    <tr><td>IV</td><td>Pilling-Bedworth/oxide film</td><td>2</td><td>Medium</td><td>Do well; commonly paired with corrosion mechanism.</td></tr>
+    <tr><td>IV</td><td>Corrosion protection methods</td><td>1</td><td>Easy</td><td>Skim all methods; sacrificial anodic was asked.</td></tr>
+    </tbody></table></div>
+    <h2>Unit I: Fuels</h2>
+    <h3>Calorific Value, Bomb Calorimeter, Boy's Calorimeter</h3>
+    <p>What it is about: heat released by fuel; GCV/HCV vs NCV/LCV; experimental determination; correction terms.</p>
+    <p>Do not miss: water equivalent, fuse wire/acid corrections, latent heat correction, unit conversion.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q1(b): Why fuse wire correction is needed in Bomb calorimeter.</li>
+    <li>2025 Q3(a): Define calorific value, units, and unit interconversion.</li>
+    <li>2025 Q3(b): Boy's calorimeter numerical for gaseous fuel; calculate NCV and GCV.</li>
+    <li>2023 Q1(a): Bomb calorimeter numerical; calculate gross and net calorific value.</li>
+    <li>2024 Q2(a): Bomb calorimeter numerical with corrections; calculate GCV and NCV.</li>
+    </ul>
+    <p>Difficulty: Medium. Mostly formula work; easy marks if the correction signs are clear.</p>
+    <h3>Coal Analysis, Carbonization, Metallurgical Coke</h3>
+    <p>What it is about: proximate/ultimate analysis, coking/caking coal, carbonization, Otto-Hoffmann by-product oven.</p>
+    <p>Do not miss: proximate analysis steps, Kjeldahl nitrogen, diagram of Otto-Hoffmann oven, by-products recovery.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q2(a): Ultimate analysis; estimation of nitrogen by Kjeldahl's method.</li>
+    <li>2025 Q2(c): Otto-Hoffmann by-product oven diagram, working, by-product recovery.</li>
+    <li>2023 Q2(a): Carbonization of coal; Otto-Hoffmann oven method; advantages over earlier methods.</li>
+    <li>2024 Q1(a): "All coking coals are caking coals but all caking coals are not coking coals."</li>
+    <li>2024 Q3(a): Proximate analysis numerical: moisture, volatile matter, ash, fixed carbon.</li>
+    </ul>
+    <p>Difficulty: Medium. Diagrams and stepwise procedures matter.</p>
+    <h3>Combustion Numericals</h3>
+    <p>What it is about: oxygen/air required from elemental composition of fuel.</p>
+    <p>Do not miss: C, H, S consume oxygen; oxygen already present in fuel is subtracted; air contains about 23% oxygen by mass.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q2(b): Oxygen and air required for 3 kg coal with 40% excess air.</li>
+    <li>2024 Q3(c): Minimum air required for complete combustion of 1 kg coal.</li>
+    </ul>
+    <p>Difficulty: Medium. Practice 2-3 examples.</p>
+    <h3>Petroleum, Cracking, Knocking, Octane/Cetane</h3>
+    <p>What it is about: refining/cracking, thermal vs catalytic cracking, knocking in petrol/diesel engines.</p>
+    <p>Do not miss: fixed-bed catalytic cracking, advantages over thermal cracking, chemical structure vs knocking, octane and cetane trend.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q3(c): Short notes: knocking, catalytic cracking.</li>
+    <li>2023 Q2(b): Knocking in IC engine; significance with chemical constituents of fuels.</li>
+    <li>2023 Q3(a): Advantages of catalytic cracking; fixed-bed catalytic cracking and mechanism.</li>
+    <li>2024 Q1(b): Poor gasoline fuels can be good diesel fuels; explain.</li>
+    <li>2024 Q2(b): Advantages of catalytic cracking over thermal cracking.</li>
+    <li>2024 Q2(c): Knocking in IC engine; relation between chemical structure and knocking in petrol engine.</li>
+    </ul>
+    <p>Difficulty: Medium. Very high return topic.</p>
+    <h3>Fuel Types and Fuel Comparison</h3>
+    <p>What it is about: solid/liquid/gaseous fuels, producer gas, relative merits and demerits.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q3(c): Short note on producer gas.</li>
+    <li>2023 Q3(b): Relative merits and demerits of solid, liquid, and gaseous fuels.</li>
+    <li>2024 Q3(b): Gaseous fuels, examples, merits and demerits over solid/liquid fuels.</li>
+    </ul>
+    <p>Difficulty: Easy. Prepare points in tables.</p>
+    <h2>Unit II: Phase Rule and Polymers</h2>
+    <h3>Phase Rule Basics</h3>
+    <p>What it is about: Gibbs phase rule, phase/component/degree of freedom, phase diagrams, eutectic/congruent/triple point.</p>
+    <p>Do not miss: formula <code>F = C - P + 2</code>; condensed phase rule; definitions with examples.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q1(d): Congruent melting point, triple point, expression of phase rule.</li>
+    <li>2025 Q5(c): What is a phase diagram; salient features of a typical phase diagram.</li>
+    <li>2025 Q5(d): Degree of freedom; degrees of freedom for two partially miscible liquids without vapour.</li>
+    <li>2023 Q1(b): State Gibbs phase rule; explain components, degree of freedom, phase.</li>
+    <li>2024 Q1(c): Eutectic mixture has definite composition and sharp melting point but is not a compound; justify.</li>
+    </ul>
+    <p>Difficulty: Medium. Definitions repeat; diagrams make it easier to score.</p>
+    <h3>Water System Phase Diagram</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2023 Q5(a): Labelled phase diagram of water system; curves, points, areas; supercooled water.</li>
+    <li>2024 Q4(a): Phase diagram of water system with labelled diagram.</li>
+    </ul>
+    <p>Difficulty: Medium. Do deeply if diagrams are comfortable; otherwise memorize labelled structure.</p>
+    <h3>Lead-Silver System</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q4(b): Lead-silver system with suitable phase diagram.</li>
+    <li>2024 Q5(a): Lead-silver system and desilverisation of argentiferous lead.</li>
+    </ul>
+    <p>Difficulty: Medium-Difficult. Learn diagram + Pattinson/desilverisation application.</p>
+    <h3>Congruent Melting / Zinc-Magnesium Type Systems</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2023 Q4(a): Two-component system with compound having congruent melting point.</li>
+    <li>2025 Q1(d): Congruent melting point definition.</li>
+    </ul>
+    <p>Difficulty: Medium. Prepare concept and labelled diagram; don't over-invest beyond syllabus.</p>
+    <h3>Polymer Classification and Basic Concepts</h3>
+    <p>What it is about: functionality, linear/branched/cross-linked polymers, thermoplastics vs thermosets, addition vs condensation.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q1(c): Functionality and role in linear, branched, cross-linked polymers.</li>
+    <li>2025 Q5(a): Classification of polymers.</li>
+    <li>2025 Q5(b): Thermosetting vs thermoplastics with examples.</li>
+    <li>2024 Q5(b): Addition and condensation polymerization with examples.</li>
+    </ul>
+    <p>Difficulty: Easy-Medium. Scoring theory.</p>
+    <h3>Individual Polymers: Preparation, Properties, Uses</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q4(c): Monomeric units of HDPE, Bakelite, Nylon 6,6, Glyptal.</li>
+    <li>2023 Q4(b): Preparation, properties, uses: phenol-formaldehyde resin, LDPE, Nylon.</li>
+    <li>2024 Q1(d): Preparation method of Nylon 6,6.</li>
+    <li>2024 Q4(b): Preparation, properties, application of any two: Teflon/PTFE, PAN, Bakelite, Glyptal.</li>
+    </ul>
+    <p>Difficulty: Medium. Make a one-page table of monomer, reaction type, properties, uses.</p>
+    <h3>Specialty Polymers</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q4(a): Conducting polymers, classification, uses.</li>
+    <li>2023 Q1(c): Conducting polymers with example.</li>
+    <li>2023 Q5(b): Short notes on liquid crystalline, electroluminescent, biodegradable polymers.</li>
+    </ul>
+    <p>Difficulty: Easy-Medium. Conducting polymers are most important here.</p>
+    <h2>Unit III: Water</h2>
+    <h3>Hardness, CaCO3 Equivalents, EDTA</h3>
+    <p>What it is about: temporary/permanent hardness, EDTA titration, expressing hardness as CaCO3 equivalent.</p>
+    <p>Do not miss: equivalent weight method, total/permanent/temporary hardness, boiled-water EDTA reading.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q6(c): Why hardness is expressed as CaCO3 equivalent; CaCO3 equivalent of CaCl2.</li>
+    <li>2025 Q7(a): Principle of EDTA method for determination of hardness.</li>
+    <li>2024 Q1(f): CaSO4 hardness as CaCO3 equivalent.</li>
+    <li>2024 Q6(a): EDTA numerical; calculate each type of hardness.</li>
+    <li>2024 Q6(b): Calculate temporary and permanent hardness from impurities.</li>
+    </ul>
+    <p>Difficulty: Medium. Numericals are high-yield.</p>
+    <h3>Lime-Soda Process</h3>
+    <p>What it is about: softening water using lime and soda; reactions; hot lime-soda functions; numerical dosing.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q6(b): Lime and soda required for 50,000 L hard water.</li>
+    <li>2023 Q1(d): Lime and soda required for 20,000 L water with given salts and purity.</li>
+    <li>2023 Q6(a): Softening of water; functions of lime and soda in hot lime-soda process.</li>
+    <li>2024 Q7(b): Principle and chemical reactions of lime-soda process.</li>
+    </ul>
+    <p>Difficulty: Medium-Difficult. Do deeply; reaction memory plus numericals.</p>
+    <h3>Boiler Problems and Internal Conditioning</h3>
+    <p>What it is about: scale/sludge, carbonate/phosphate/Calgon conditioning, caustic embrittlement, priming/foaming.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q7(b): Carbonate and Calgon conditioning.</li>
+    <li>2023 Q6(b): Scales and sludges, disadvantages, prevention.</li>
+    <li>2023 Q6(c): Why Calgon conditioning is better than phosphate conditioning.</li>
+    <li>2023 Q7(c): Caustic embrittlement: cause and prevention.</li>
+    <li>2024 Q1(e): Why phosphate conditioning is better than carbonate conditioning.</li>
+    <li>2024 Q7(c): Differentiate priming and foaming.</li>
+    </ul>
+    <p>Difficulty: Medium. Very repeated; prepare comparison tables.</p>
+    <h3>Zeolite Process</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2023 Q7(a): Zeolite process, advantages and limitations.</li>
+    <li>2024 Q6(c): Disadvantages of zeolite process.</li>
+    </ul>
+    <p>Difficulty: Easy-Medium. Learn reactions and regeneration.</p>
+    <h3>Ion Exchange</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q6(a): Ion exchange process for softening; why it is most efficient.</li>
+    </ul>
+    <p>Difficulty: Medium. One clear long answer is enough.</p>
+    <h3>Alkalinity</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q7(c): Alkalinity numerical using phenolphthalein and methyl orange indicators.</li>
+    <li>2024 Q7(a): Alkalinity as CaCO3 equivalents using methyl orange and phenolphthalein.</li>
+    </ul>
+    <p>Difficulty: Medium. Practice the P and M cases.</p>
+    <h3>Desalination / Reverse Osmosis</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2023 Q7(b): Principle of desalination by reverse osmosis.</li>
+    </ul>
+    <p>Difficulty: Easy. Short note level.</p>
+    <h2>Unit IV: Corrosion, Green Chemistry, Nano Chemistry</h2>
+    <h3>Corrosion Mechanisms: Dry, Wet, Rusting, Electrochemical</h3>
+    <p>What it is about: dry oxidation, wet/electrochemical corrosion, rusting of iron, hydrogen evolution and oxygen absorption.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q8(a): Mechanism of rusting of iron; Pilling-Bedworth ratio.</li>
+    <li>2023 Q9(a): Hydrogen evolution and oxygen absorption in electrochemical corrosion.</li>
+    <li>2024 Q9(a): Theory and mechanism of dry corrosion.</li>
+    <li>2024 Q1(g): Why impure metals corrode faster than pure metal.</li>
+    <li>2024 Q1(h): Half-immersed metal rod corrodes at bottom; reason.</li>
+    </ul>
+    <p>Difficulty: Medium-Difficult. Reactions and anodic/cathodic areas are important.</p>
+    <h3>Pilling-Bedworth Ratio and Oxide Film</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q8(a): Pilling-Bedworth ratio with rusting.</li>
+    <li>2023 Q8(a): Nature of oxide in oxidation corrosion; Pilling-Bedworth ratio.</li>
+    </ul>
+    <p>Difficulty: Medium. Learn ratio meaning: protective vs non-protective oxide.</p>
+    <h3>Types and Factors Affecting Corrosion</h3>
+    <p>What it is about: galvanic, pitting, differential aeration, stress corrosion, soil corrosion; environmental and metal factors.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q9(a): Factors affecting corrosion.</li>
+    <li>2023 Q8(c): Stress corrosion and responsible factors.</li>
+    <li>2023 Q9(c): Factors influencing corrosion.</li>
+    <li>2024 Q8(a): Factors influencing corrosion rate: temperature, nature of metal, pH.</li>
+    <li>2024 Q1(g): Impure metals corrode faster.</li>
+    <li>2024 Q1(h): Differential aeration corrosion in half-immersed rod.</li>
+    </ul>
+    <p>Difficulty: Medium. High-yield theory.</p>
+    <h3>Corrosion Protection</h3>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2023 Q1(e): Sacrificial anodic protection; condition for a metal to act as sacrificial anode to iron.</li>
+    </ul>
+    <p>Difficulty: Easy. Skim galvanization, tinning, cathodic protection, sacrificial protection, electroplating even though only one was asked.</p>
+    <h3>Green Chemistry and Green Technology</h3>
+    <p>What it is about: 12 principles, atom economy, zero waste, alternative feedstocks/reagents/solvents, energy minimization.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q1(f): Higher atom economy means more efficient reaction; justify with example.</li>
+    <li>2025 Q8(b): Zero waste technology with examples.</li>
+    <li>2025 Q9(b): Any 6 principles of green technology.</li>
+    <li>2023 Q8(b): Define green chemistry and explain 12 principles.</li>
+    <li>2024 Q9(b): Short notes: alternative feedstocks and innocuous reagents.</li>
+    </ul>
+    <p>Difficulty: Easy. Very scoring; don't skip.</p>
+    <h3>Nanomaterials: Properties, BET, TEM, Applications</h3>
+    <p>What it is about: nanoscale property change, surface area, surface characterization, BET and TEM, applications.</p>
+    <p>Matched questions:</p>
+    <ul>
+    <li>2025 Q1(a): Electrical property of bulk materials vs nanomaterials.</li>
+    <li>2025 Q8(c): Surface characterization of nanomaterials; TEM method.</li>
+    <li>2025 Q9(c): Applications of nanomaterials in medicine and electronics.</li>
+    <li>2023 Q9(b): BET surface characterization technique and applications.</li>
+    <li>2024 Q8(b): BET surface characterization technique and applications.</li>
+    </ul>
+    <p>Difficulty: Medium. BET is repeating; TEM is also important.</p>
+    <h2>What To Skip, Skim, Or Drill</h2>
+    <p><strong class="label">Drill:</strong></p>
+    <ul>
+    <li>Bomb/Boy's calorimeter and NCV/GCV.</li>
+    <li>Coal proximate/ultimate analysis and Otto-Hoffmann oven.</li>
+    <li>Cracking and knocking.</li>
+    <li>Hardness, lime-soda, alkalinity numericals.</li>
+    <li>Boiler conditioning comparisons.</li>
+    <li>Corrosion mechanisms and factors.</li>
+    <li>BET/TEM and green chemistry principles.</li>
+    </ul>
+    <p><strong class="label">Skim:</strong></p>
+    <ul>
+    <li>Producer gas and gaseous fuel comparison.</li>
+    <li>Zeolite, ion exchange, RO.</li>
+    <li>Specialty polymer short notes except conducting polymers.</li>
+    <li>Sacrificial protection plus other protection methods.</li>
+    </ul>
+    <p>Only basic coverage unless time remains:</p>
+    <ul>
+    <li>Municipal water supply, breakpoint chlorination, defluoridation.</li>
+    <li>Tinning, galvanization, electroplating details.</li>
+    <li>Full Zinc-Magnesium details beyond congruent melting diagrams.</li>
+    </ul>
+    <h2>Fast Exam Strategy</h2>
+    <p>1. Keep numerical formulas on one sheet: calorific value, combustion air, hardness as CaCO3, EDTA, lime-soda, alkalinity.</p>
+    <p>2. Prepare diagrams: Otto-Hoffmann oven, water phase diagram, lead-silver phase diagram, zinc-magnesium/congruent melting if taught.</p>
+    <p>3. Prepare comparison tables: solid/liquid/gaseous fuels, thermal vs catalytic cracking, thermoplastic vs thermoset, Calgon vs phosphate/carbonate, priming vs foaming, dry vs wet corrosion.</p>
+    <p>4. For Unit IV, write answers with mechanism + example + prevention/application. That structure fits most corrosion/nano/green questions.</p>
+  </main>
+</body>
+</html>
